@@ -1,4 +1,4 @@
-## AI Chatbot with LangChain & Next.js - Day 5
+select ## AI Chatbot with LangChain & Next.js - Day 5
 
 ### เพิ่ม UI Feature: Chat History
 #### 1. ติดตั้ง shadcn/ui Dropdown Menu และ table
@@ -1662,7 +1662,7 @@ export function GeneralTab() {
 ```
 
 ###### 6. แก้ไข global.css
-แก้ไขไฟล์ `styles/globals.css`
+แก้ไขไฟล์ `app/globals.css`
 ```css
 @import "tailwindcss";
 @import "tw-animate-css";
